@@ -77,8 +77,7 @@ public class Pacientes extends MedIA {
         // Más validaciones según sea necesario
     }
 
-    // Método toString
-    @Override
+
     public String toString() {
         return "Pacientes{" +
                 ", dpi='" + dpi + '\'' +
