@@ -47,8 +47,6 @@ public class TipoDiagnostico {
         this.fechaDiagnostico = fechaDiagnostico;
     }
 
-    // Método toString
-    @Override
     public String toString() {
         return "TipoDiagnostico{" +
                 "codigo='" + codigo + '\'' +
